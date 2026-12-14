@@ -34,13 +34,13 @@
 
 ### Windows Desktop Application
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.jpg)
 
 ![Candidates Management](screenshots/candidates.png)
 
 ### Android Companion
 
-![Android Home](screenshots/android-home.png)
+![Android Home](screenshots/android-home.jpg)
 
 ![Document Capture](screenshots/document-capture.png)
 
