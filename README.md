@@ -29,6 +29,23 @@
 
 <div dir="rtl">
 
+
+## Screenshots
+
+### Windows Desktop Application
+
+![Dashboard](screenshots/dashboard.png)
+
+![Candidates Management](screenshots/candidates.png)
+
+### Android Companion
+
+![Android Home](screenshots/android-home.png)
+
+![Document Capture](screenshots/document-capture.png)
+
+
+
 ## العربية
 
 ### نظرة سريعة
@@ -319,6 +336,6 @@ For activation or any question, contact the developer by WhatsApp from the activ
 
 <div align="center">
 
-© FW — All rights reserved · جميع الحقوق محفوظة
+© FouadWre — All rights reserved · جميع الحقوق محفوظة
 
 </div>
